@@ -1,0 +1,8 @@
+quarter,low_pct,high_pct,status,source,confidence
+2025Q2,-5,0,forecast,"TrendForce press release 25 Mar 2025 (conventional DRAM)",medium
+2025Q3,10,15,forecast,"TrendForce press release 7 Jul 2025 (conventional DRAM)",medium
+2025Q4,45,50,reported,"TrendForce press release 26 Feb 2026 (conventional DRAM, reported)",high
+2026Q1,90,95,forecast,"TrendForce/DRAMeXchange 2 Feb 2026 (conventional DRAM, revised up from 55-60%)",medium
+2026Q2,58,63,forecast,"TrendForce press release 31 Mar 2026 (conventional DRAM)",medium
+2026Q3,13,18,forecast,"TrendForce press release 3 Jul 2026 (conventional DRAM)",medium
+2026Q4,10,15,forecast,"TrendForce press releases 30 Sep and 1 Dec 2026 (conventional DRAM)",medium

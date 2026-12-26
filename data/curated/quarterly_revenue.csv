@@ -1,0 +1,31 @@
+period_end,company,metric,value_usd_bn,source,confidence
+2023-04-30,Nvidia,Data Center revenue,4.28,"NVIDIA Q1 FY24 results press release",medium
+2023-07-30,Nvidia,Data Center revenue,10.32,"NVIDIA Q2 FY24 results press release",medium
+2023-10-29,Nvidia,Data Center revenue,14.51,"NVIDIA Q3 FY24 results press release",medium
+2024-01-28,Nvidia,Data Center revenue,18.40,"NVIDIA Q4 FY24 results press release",medium
+2024-04-28,Nvidia,Data Center revenue,22.56,"NVIDIA Q1 FY25 results press release",medium
+2024-07-28,Nvidia,Data Center revenue,26.27,"NVIDIA Q2 FY25 results press release",medium
+2024-10-27,Nvidia,Data Center revenue,30.77,"NVIDIA Q3 FY25 results press release",medium
+2025-01-26,Nvidia,Data Center revenue,35.58,"NVIDIA Q4 FY25 results press release",medium
+2025-04-27,Nvidia,Data Center revenue,39.11,"NVIDIA Q1 FY26 results press release",medium
+2025-07-27,Nvidia,Data Center revenue,41.10,"NVIDIA Q2 FY26 results press release",medium
+2025-10-26,Nvidia,Data Center revenue,51.22,"NVIDIA Q3 FY26 results press release",medium
+2026-01-25,Nvidia,Data Center revenue,62.3,"NVIDIA Q4 FY26 results press release (25 Feb 2026)",high
+2026-04-26,Nvidia,Data Center revenue,75.2,"NVIDIA Q1 FY27 results press release (May 2026)",high
+2026-07-26,Nvidia,Data Center revenue,89.0,"NVIDIA Q2 FY27 results press release (Aug 2026)",high
+2026-10-25,Nvidia,Data Center revenue,107.6,"NVIDIA Q3 FY27 results press release (17 Nov 2026)",high
+2023-06-01,Micron,Total revenue,3.75,"Micron FQ3-23 results press release",medium
+2023-08-31,Micron,Total revenue,4.01,"Micron FQ4-23 results press release",medium
+2023-11-30,Micron,Total revenue,4.73,"Micron FQ1-24 results press release",medium
+2024-02-29,Micron,Total revenue,5.82,"Micron FQ2-24 results press release",medium
+2024-05-30,Micron,Total revenue,6.81,"Micron FQ3-24 results press release",medium
+2024-08-29,Micron,Total revenue,7.75,"Micron FQ4-24 results press release",medium
+2024-11-28,Micron,Total revenue,8.71,"Micron FQ1-25 results press release",medium
+2025-02-27,Micron,Total revenue,8.05,"Micron FQ2-26 results press release (year-ago column)",high
+2025-05-29,Micron,Total revenue,9.30,"Micron FQ3-26 results press release (year-ago column)",high
+2025-08-28,Micron,Total revenue,11.32,"Micron FQ4-25 results press release",medium
+2025-11-27,Micron,Total revenue,13.64,"Micron FQ1-27 results press release, SEC 8-K (year-ago column)",high
+2026-02-26,Micron,Total revenue,23.86,"Micron FQ2-26 results press release",high
+2026-05-28,Micron,Total revenue,41.46,"Micron FQ3-26 results press release, SEC 8-K",high
+2026-09-03,Micron,Total revenue,54.23,"Micron FQ1-27 results press release, SEC 8-K (prior-quarter column)",high
+2026-12-03,Micron,Total revenue,63.61,"Micron FQ1-27 results press release, SEC 8-K (17 Dec 2026)",high

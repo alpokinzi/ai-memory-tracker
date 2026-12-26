@@ -1,0 +1,18 @@
+quarter,company,share_pct,revenue_usd_bn,source,confidence
+2025Q3,SK hynix,33.2,13.75,"TrendForce press release 26 Nov 2025 (3Q25 DRAM ranking)",high
+2025Q3,Samsung,32.6,13.5,"TrendForce press release 26 Nov 2025 (3Q25 DRAM ranking)",high
+2025Q3,Micron,25.7,10.65,"TrendForce press release 26 Nov 2025 (3Q25 DRAM ranking)",high
+2025Q4,Samsung,36.0,19.30,"TrendForce press release 26 Feb 2026 (4Q25 DRAM ranking)",high
+2025Q4,SK hynix,32.1,17.22,"TrendForce press release 26 Feb 2026 (4Q25 DRAM ranking)",high
+2025Q4,Micron,22.4,11.98,"TrendForce press release 26 Feb 2026 (4Q25 DRAM ranking)",high
+2026Q1,Samsung,38.5,37.32,"TrendForce press release 1 Jun 2026 (1Q26 DRAM ranking)",high
+2026Q1,SK hynix,28.8,27.98,"TrendForce press release 1 Jun 2026 (1Q26 DRAM ranking)",high
+2026Q1,Micron,22.4,21.75,"TrendForce press release 1 Jun 2026 (1Q26 DRAM ranking)",high
+2026Q1,CXMT,7.6,,"TrendForce via The Herald Business, 8 Sep 2026",medium
+2026Q2,Samsung,39.4,60.98,"TrendForce press release 7 Sep 2026 (2Q26 DRAM ranking)",high
+2026Q2,SK hynix,24.9,38.59,"TrendForce press release 7 Sep 2026 (2Q26 DRAM ranking)",high
+2026Q2,Micron,23.3,36.0,"TrendForce press release 7 Sep 2026 (2Q26 DRAM ranking)",high
+2026Q2,CXMT,9.5,,"TrendForce via The Herald Business, 8 Sep 2026",medium
+2026Q3,Samsung,37.8,72.8,"TrendForce press release 1 Dec 2026 (3Q26 DRAM ranking)",high
+2026Q3,SK hynix,28.7,55.34,"TrendForce press release 1 Dec 2026 (3Q26 DRAM ranking)",high
+2026Q3,Micron,20.6,39.75,"TrendForce press release 1 Dec 2026 (3Q26 DRAM ranking)",high

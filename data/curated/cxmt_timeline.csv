@@ -1,0 +1,12 @@
+date,event,category,source,confidence
+2016-05-01,CXMT founded in Hefei (as Innotron Memory),corporate,Wikipedia (company history),high
+2019-12-01,19nm DDR4 and LPDDR4 in production at ~20k wafers/month,technology,"EE Times interview, Dec 2019",medium
+2025-01-30,16nm G4 DDR5 ships in retail DDR5-6000 kits,technology,"TechPowerUp, 30 Jan 2025",medium
+2025-12-30,Files STAR Market IPO prospectus (29.5bn yuan raise planned),corporate,"Reuters, Dec 2025",high
+2026-05-18,Prospectus update: 1Q26 revenue 50.8bn yuan (+700% YoY),financial,"Reuters, 18 May 2026",high
+2026-06-05,CSRC approves IPO registration,corporate,Wikipedia (citing CSRC),high
+2026-06-08,US Department of Defense adds CXMT to its Chinese military companies list,policy,"Reuters, 8 Jun 2026",high
+2026-07-27,"Lists on Shanghai STAR Market (688825), opens ~470% above IPO price",corporate,"Financial Times, 27 Jul 2026",high
+2026-07-28,KOSPI falls 8% as Samsung and SK hynix sell off after CXMT listing,market,"The Asia Business Daily, 28 Jul 2026",high
+2026-08-31,Low-rate HBM3E risk production reported,technology,"The Information, 31 Aug 2026",medium
+2026-09-08,"Reaches ~10% DRAM revenue share in 2Q26; server DRAM revenue tops mobile for first time","market share","Counterpoint Research; TrendForce via The Herald Business",high

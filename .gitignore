@@ -1,0 +1,7 @@
+__pycache__/
+data/cache/
+.pytest_cache/
+.venv/
+venv/
+data/retail/alerts.md
+publish_log.txt

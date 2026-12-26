@@ -1,0 +1,12 @@
+period,metric,value,unit,source,confidence
+2025Q1,DRAM revenue share,6,%,"Businesskorea, 20 Jun 2025 (via Wikipedia)",low
+2025Q2,DRAM revenue share,4,%,"Counterpoint Research quarterly tracker; CXMT prospectus (via Reuters 31 Dec 2025)",high
+2025Q3,DRAM revenue share,5,%,"Counterpoint Research quarterly tracker (Dec 2026 update)",high
+2025Q4,DRAM revenue share,8,%,"Counterpoint Research quarterly tracker (Dec 2026 update)",high
+2026Q1,DRAM revenue share,8,%,"Counterpoint Research quarterly tracker (Dec 2026 update); TrendForce: 7.6%",high
+2026Q2,DRAM revenue share,10,%,"Counterpoint Research quarterly tracker (Dec 2026 update); TrendForce: 9.5%",high
+2026Q3,DRAM revenue share,9,%,"Counterpoint Research quarterly tracker (Dec 2026 update)",high
+2019Q4,Wafer capacity,20,k wafers/month,"EE Times interview, Dec 2019 (via Wikipedia)",medium
+2020Q4,Wafer capacity,40,k wafers/month,"Blocks & Files, 13 Oct 2020 (via Wikipedia)",medium
+2026Q3,Wafer capacity,300,k wafers/month,"The Asia Business Daily, 28 Jul 2026 (estimate, unattributed)",low
+2028Q4,Wafer capacity target,500,k wafers/month,"The Asia Business Daily, 28 Jul 2026 (projection, unattributed)",low
