@@ -10,7 +10,7 @@ to be the AI boom. The dashboard traces that chain:
 **AI demand → data-centre capex → GPUs → HBM → DRAM supply → RAM prices → Micron / SK hynix / Samsung profits**,
 with China's **CXMT** as the supply-side wildcard.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app  <!-- replace after deploying -->
+**Live app: [ai-memory-tracker.streamlit.app](https://ai-memory-tracker.streamlit.app)**
 
 ## Features
 
